@@ -1,38 +1,81 @@
-.App {
+
+.App{
+  border:10px solid rgb(215, 163, 250);
+  border-radius: 10px;
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  padding: 50px 30px;
   text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(250, 242, 248);
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App h2{
+  border: 3px solid pink;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+  bottom:50px;
+  box-shadow: 3px color(srgb rgb(255, 215, 238) green blue);
+  background-color: rgb(235, 149, 231);
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.todolist{
   display: flex;
   flex-direction: column;
+  padding: 30px;
+
+}
+input{
+margin-bottom: 10px;
+padding: 10px;
+outline:none;
+border-radius: 20px;
+}
+button{
+color: aliceblue;
+background-color: rgb(245, 118, 222);
+}
+button:hover{
+  background-color: aliceblue;
+  color:rgb(245, 118, 222);
+  transition:1s
+}
+input:focus{
+  border-color: rgb(226, 43, 153);
+}
+
+button{
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 10px;
+}
+.todolist ul li{
+  width: 300px;
+  overflow-wrap: break-word;
+  list-style-type:"🌸";
+  cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif;
+  width: max-content;
+
+}
+.done{
+  text-decoration: line-through;
+}
+.list{
+  width:293px;
+  display: flex;
+  justify-content:space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
+  text-align: center;
+  border: 2px solid pink;
+  position:relative;
+  right:38px;
+  padding: 10px;
+  padding-left:25px;
+  margin-bottom: 10px;
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }
